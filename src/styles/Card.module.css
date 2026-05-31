@@ -1,0 +1,58 @@
+.card {
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  margin: 15px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  display: flex;
+  flex-direction: column;
+  height: 200px; /* Фиксированная высота для выравнивания */
+  overflow: hidden; /* Обрезаем текст, если не помещается */
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+}
+
+.title {
+  margin-top: 0;
+  margin-bottom: 10px;
+  font-size: 1.2em;
+  color: #333;
+}
+
+.body {
+  font-size: 0.95em;
+  color: #666;
+  line-height: 1.5;
+  flex-grow: 1; /* Занимает оставшееся пространство */
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+  /* Планшеты */
+  .card {
+    margin: 10px;
+    height: auto; /* Автоматическая высота на меньших экранах */
+  }
+  .title {
+    font-size: 1.1em;
+  }
+}
+
+@media (max-width: 480px) {
+  /* Мобильные */
+  .card {
+    padding: 15px;
+    margin: 8px;
+  }
+  .title {
+    font-size: 1em;
+    margin-bottom: 8px;
+  }
+  .body {
+    font-size: 0.9em;
+  }
+}

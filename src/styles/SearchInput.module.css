@@ -1,0 +1,36 @@
+.searchInputContainer {
+  width: 100%;
+  max-width: 600px; /* Ограничиваем ширину для лучшей читаемости */
+  margin: 20px auto;
+  padding: 0 15px; /* Отступы по бокам */
+  box-sizing: border-box;
+}
+
+.input {
+  width: 100%;
+  padding: 12px 15px;
+  font-size: 1em;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+  box-sizing: border-box; /* Учитываем padding и border в общей ширине */
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.input:focus {
+  outline: none;
+  border-color: #3498db;
+  box-shadow: 0 0 5px rgba(52, 152, 219, 0.5);
+}
+
+/* Адаптивность */
+@media (max-width: 480px) {
+  .searchInputContainer {
+    margin: 15px auto;
+    padding: 0 10px;
+  }
+  .input {
+    padding: 10px 12px;
+    font-size: 0.95em;
+  }
+}

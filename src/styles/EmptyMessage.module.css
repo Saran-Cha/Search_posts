@@ -1,0 +1,19 @@
+.emptyContainer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 30px;
+  color: #777;
+  font-style: italic;
+  text-align: center;
+  margin: 20px auto;
+  max-width: 500px;
+}
+
+/* Адаптивность */
+@media (max-width: 480px) {
+  .emptyContainer {
+    padding: 20px;
+    margin: 15px auto;
+  }
+}

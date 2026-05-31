@@ -1,0 +1,43 @@
+.errorContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background-color: #ffebee;
+  color: #c62828;
+  border-radius: 8px;
+  text-align: center;
+  margin: 20px auto;
+  max-width: 500px;
+}
+
+.errorMessage {
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+
+.retryButton {
+  padding: 10px 20px;
+  background-color: #e57373;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.retryButton:hover {
+  background-color: #d32f2f;
+}
+
+/* Адаптивность */
+@media (max-width: 480px) {
+  .errorContainer {
+    padding: 15px;
+    margin: 15px auto;
+  }
+  .retryButton {
+    padding: 8px 15px;
+  }
+}
